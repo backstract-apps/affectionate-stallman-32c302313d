@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-f4e702aece4544d9976ca77a88ca97c0-deployment-3be12e1d-cec0-4ee0-b3e1-529fb89477bc
+  namespace: apps-dev
+data:
+    CLERK_SECRET_KEY: "iouiouiouo"
+    CLERK_PUBLISHABLE_KEY: "liouiooiuoi"
+    AUTHORIZED_PARTIES: "kuyiuyiyi"
